@@ -1,0 +1,54 @@
+:root{
+    --pink:#f1a1ab; /* Softer pink like the example */
+}
+*{
+    margin:0; padding:0;
+    box-sizing: border-box;
+    font-family: 'Verdana', sans-serif;
+    text-decoration:none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+section{ padding:2rem 9%; }
+
+/* Header & Nav */
+header{
+    position: fixed;
+    top:0; left:0; right:0;
+    background:#fff;
+    padding:2rem 9%;
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+/* Home Section */
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh;
+    background: url('images/home-bg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Product Box Fix */
+.products .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap:1.5rem;
+}
+.products .box-container .box{
+    border: .1rem solid rgba(0,0,0,.1);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.05);
+    border-radius: .5rem;
+    background: #fff;
+}
