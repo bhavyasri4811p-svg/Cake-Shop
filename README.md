@@ -8,11 +8,13 @@
 - Responsive design using CSS  
 - Smooth navigation using anchor links  
 - Simple and elegant website structure
+
 🛠️ Technologies Used
 - HTML5  
 - CSS3  
 - Font Awesome icons  
-- Responsive web design techniques  
+- Responsive web design techniques
+
 📂 How Data Is Stored
 - Website content is written directly in HTML files  
 - Styling is managed through CSS files  
